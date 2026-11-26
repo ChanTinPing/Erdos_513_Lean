@@ -1,0 +1,67 @@
+{
+  "direct_checks": {
+    "Section12C3_0_C4_263_D0_1367_1734": {
+      "axioms": {
+        "Erdos513.FC513.canonical_maximum_C3_0_C4_263_D0_1367_1734": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos513.dLowOriginalC60Zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos513.exactValueClaim_C3_0_C4_263_D0_1367_1734": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "exit_code": 0,
+      "native_log_sha256": "4d67295196ac0c5a052c0f5fe288c70a469129d3be087ab3a8ae5dd8d9f16199",
+      "source_sha256": "6dbc6576caa05537e121f650ada1fc39b2219342dcd0fd6dd75e05b78043214f"
+    },
+    "Section12JSP000411ExactAttainedC60RegularGraft": {
+      "axioms": {
+        "Erdos513.FC513.jsp000411_canonical_exact_attained_c60_regular_graft": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Erdos513.jsp000411_exact_value_c60_regular_graft": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "exit_code": 0,
+      "native_log_sha256": "0bb1fa1d4dc500415de9c9f88d6fb35772a1a33cd63e6ffc11b8b9024ce85f4e",
+      "source_sha256": "3f41a390ea4d7b4e01a82a8544ac5d88a14ee984bca0a40628e549c3e8701e3e"
+    }
+  },
+  "mathlib": "c55e6e786f49471c72fbddbec5415808896aec1e",
+  "previous_replay": {
+    "checked": 66665,
+    "compressed_transcript_sha256": "79764f4814b362917183dc47c9ab10ae3976f4f53fff0bd7c150b6969cc7e42c",
+    "failed_module": "Section12C3_0_C4_263_D0_1367_1734",
+    "fresh": 2410,
+    "selected": 66667,
+    "source_archive_sha256": "968e45c660c72b67c9b7fe5984d52b3b7b8e86bef94c7b987395fa37b2afbe3f",
+    "transcript": "C60-PRE-FINAL.log.xz",
+    "transcript_sha256": "77b1b8e28a0a47f53384e0b1901262c8a4e6635e4120d05a345bd7c1e7fdaea2"
+  },
+  "proof_source_repair": {
+    "after_sha256": "6dbc6576caa05537e121f650ada1fc39b2219342dcd0fd6dd75e05b78043214f",
+    "before_sha256": "4864604f117d30138cbc16ff5f72860a834875bb35bff3fec7fcc35a2b5092a7",
+    "module": "Section12C3_0_C4_263_D0_1367_1734",
+    "scope": [
+      "Filter",
+      "Polynomial"
+    ]
+  },
+  "source_archive_sha256": "a14535aac2e7a13d8fb2bf2d0282c3a549a34c5ae41a9ab0cb0734622f22980d",
+  "source_key": "5afa5cfd0bec7a7411d9df4a8f28f9658559fb110b4f954b7e826d01e0036b96",
+  "toolchain": "Lean (version 4.35.0-rc3, x86_64-w64-windows-gnu, commit 470d5ce1400764999581fd26d5d72b00d990b0f4, Release)",
+  "transcript_sha256": "21a9c03a162731809d1cc5c137ab49fa7082c4190bc96073a84f430351620e0b"
+}

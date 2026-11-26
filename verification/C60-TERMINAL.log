@@ -1,0 +1,4 @@
+'Erdos513.jsp000411_exact_value_c60_regular_graft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos513.FC513.jsp000411_canonical_exact_attained_c60_regular_graft' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

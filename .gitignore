@@ -1,0 +1,4 @@
+.lake/
+.verify/
+__pycache__/
+verification/c60-compatible-git-source.tar.xz
